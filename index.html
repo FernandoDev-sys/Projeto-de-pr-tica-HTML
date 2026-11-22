@@ -409,83 +409,98 @@
 
         <section id="escolhas">
           <h2>Minhas Escolhas</h2>
-          <form>
-            <div class="campo">
-              <label>Nome da Seleção</label>
-              <input
-                type="text"
-                id="name"
-                name="nome da selecao"
-                placeholder="Digite o nome da seleção"
-                maxlength="40"
-              />
+
+          <form class="formulario-grid">
+            <div class="dados-selecao">
+              <div class="campo">
+                <label for="name">Nome da Seleção</label>
+                <input
+                  type="text"
+                  id="name"
+                  name="nome da selecao"
+                  placeholder="Digite o nome da seleção"
+                  maxlength="40"
+                />
+              </div>
+
+              <div class="campo">
+                <label for="interesse">Item de interesse</label>
+                <select id="interesse" name="item de interesse">
+                  <option value="">Selecione um Item</option>
+                  <option value="lobo">Lobo-guará</option>
+                  <option value="capivara">Capivara</option>
+                  <option value="sapo">Sapo-cururu</option>
+                  <option value="jabuti">Jabuti-piranga</option>
+                  <option value="jacare">Jacaré-açu</option>
+                  <option value="anta">Anta</option>
+                  <option value="preguica">Bicho-preguiça</option>
+                  <option value="onca">Onça-pintada</option>
+                  <option value="gato">Gato-maracajá</option>
+                  <option value="peixe_pirarucu">Peixe-pirarucu</option>
+                  <option value="ariranha">Ariranha</option>
+                  <option value="mico">Mico-leão-dourado</option>
+                  <option value="tucano">Tucano-toco</option>
+                  <option value="sucuri">Sucuri-verde</option>
+                  <option value="peixe_boi">Peixe-boi-da-amazônia</option>
+                  <option value="tamandua">Tamanduá-bandeira</option>
+                  <option value="tatu">Tatu-bola</option>
+                  <option value="sabia_laranjeira">Sabiá-laranjeira</option>
+                  <option value="arara">Arara-azul</option>
+                  <option value="jaguatirica">Jaguatirica</option>
+                </select>
+              </div>
             </div>
 
-            <div class="campo">
-              <label>Item de interesse</label>
-              <select id="interesse" name="item de interesse">
-                <option value="">Selecione um Item</option>
-                <option value="lobo">Lobo-guará</option>
-                <option value="capivara">Capivara</option>
-                <option value="sapo">Sapo-cururu</option>
-                <option value="jabuti">Jabuti-piranga</option>
-                <option value="jacare">Jacaré-açu</option>
-                <option value="anta">Anta</option>
-                <option value="preguica">Bicho-preguiça</option>
-                <option value="onca">Onça-pintada</option>
-                <option value="gato">Gato-maracajá</option>
-                <option value="peixe_pirarucu">Peixe-pirarucu</option>
-                <option value="ariranha">Ariranha</option>
-                <option value="mico">Mico-leão-dourado</option>
-                <option value="tucano">Tucano-Toco</option>
-                <option value="sucuri">Sucuri-verde</option>
-                <option value="peixe_boi">Peixe-boi-da-amazônia</option>
-                <option value="tamandua">Tamandua-Bandeira</option>
-                <option value="tatu">Tatu-bola</option>
-                <option value="sabia_laranjeira">Sabiá-laranjeira</option>
-                <option value="arara">Arara-azul</option>
-                <option value="jaguatirica">Jaguatirica</option>
-              </select>
-            </div>
+            <div class="opcoes-selecao">
+              <fieldset>
+                <legend>Motivo da escolha</legend>
 
-            <fieldset>
-              <legend>Motivo da escolha</legend>
                 <label>
                   <input type="radio" name="motivo_escolha" value="estudo" />
                   Estudo
                 </label>
+
                 <label>
                   <input type="radio" name="motivo_escolha" value="trabalho" />
                   Trabalho
                 </label>
+
                 <label>
                   <input type="radio" name="motivo_escolha" value="lazer" />
                   Lazer
                 </label>
-            </fieldset>
+              </fieldset>
 
-            <fieldset>
-              <legend>O que chamou sua atenção?</legend>
+              <fieldset>
+                <legend>O que chamou sua atenção?</legend>
+
                 <label>
                   <input type="checkbox" name="atencao" value="aparencia" />
                   Aparência
                 </label>
+
                 <label>
-                  <input type="checkbox" name="atencao" value="caracteristas" />
+                  <input
+                    type="checkbox"
+                    name="atencao"
+                    value="caracteristicas"
+                  />
                   Características
                 </label>
+
                 <label>
                   <input type="checkbox" name="atencao" value="utilidade" />
                   Utilidade
                 </label>
-            </fieldset>
+              </fieldset>
+            </div>
 
-            <div class="campo">
+            <div class="campo comentario">
               <label for="sobre_item">Comentário sobre o item</label>
               <textarea
                 id="sobre_item"
                 name="sobre_item"
-                rowa="5"
+                rows="3"
                 maxlength="300"
               ></textarea>
             </div>
@@ -493,12 +508,12 @@
         </section>
 
         <section id="sobre">
-          <div class="final"> 
-          <h2>Sobre o projeto</h2>
-          <p>
-            Este projeto tem como objetivo catalogar vinte animais da fauna
-            brasileira.
-          </p>
+          <div class="final">
+            <h2>Sobre o projeto</h2>
+            <p>
+              Este projeto tem como objetivo catalogar vinte animais da fauna
+              brasileira.
+            </p>
           </div>
         </section>
       </section>
